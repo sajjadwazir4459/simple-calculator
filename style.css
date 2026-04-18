@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #1e1e2f;
+    text-align: center;
+    padding-top: 50px;
+}
+
+h1 {
+    color: white;
+    margin-bottom: 30px;
+}
+
+
+input[type="button"] {
+    display: block;   
+    width: 220px;
+    padding: 15px;
+    margin: 12px auto; 
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    color: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: 0.3s ease;
+}
+
+
+input[type="button"]:hover {
+    transform: scale(1.05);
+}
+
+
+input[value="addition"] {
+    background: linear-gradient(135deg, #43e97b, #38f9d7);
+}
+
+input[value="subtraction"] {
+    background: linear-gradient(135deg, #fa709a, #fee140);
+}
+
+input[value="Multiplication"] {
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+}
+
+input[value="Division"] {
+    background: linear-gradient(135deg, #a18cd1, #fbc2eb);
+}
